@@ -23,18 +23,20 @@
 
 :root {
     /* mechub brand */
-    --ink-0: #0B0D12;
+    --ink-0: #111110;
     --sheen: linear-gradient(transparent, transparent);
-    --ink-1: #12151C;
-    --ink-2: #171A22;
-    --border: #262B38;
-    --text-1: #F8F9FA;
-    --text-2: #C9CED5;
-    --text-3: #9AA2AD;
-    --teal: #4DD0C8;
-    --teal-deep: #0D9488;
-    --teal-dim: #005B5A;
-    --teal-ice: #B7F5F0;
+    --ink-1: #1b1b19;
+    --ink-2: #22211e;
+    --border: #393834;
+    --text-1: #f6f3eb;
+    --text-2: #d8d5cc;
+    --text-3: #bcbab2;
+    --orange: #ff6429;
+    --signal: #ff803f;
+    --orange-deep: #e5490b;
+    --orange-dim: #7a3214;
+    --orange-ice: #ffdcc4;
+    --lcd: #ffb27a;
     --sans: 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
     --mono: 'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 
@@ -42,19 +44,19 @@
     --metal-hi: #dfe5ea;
     --metal-mid: #8c96a1;
     --metal-lo: #3b424d;
-    --plastic: #07090d;
-    --led-off: #0f2a29;
-    --led-on: var(--teal);
-    --focus: #7ff0e6;
+    --plastic: #0b0a09;
+    --led-off: #2e160c;
+    --led-on: var(--signal);
+    --focus: var(--signal);
 
-    /* mechub.org edge: teal to violet (violet used exactly as the site does) */
-    --edge-teal: #43edcd;
-    --edge-cyan: #6ff6ff;
-    --edge-violet: #a78bfa;
+    /* mechub.org card edge, orange only (cobalt is kept for AI terms) */
+    --edge-orange: #ff6429;
+    --edge-light: #ffb27a;
+    --edge-deep: #b83d0e;
 
     /* mechub.org fingerprint cursor (inline SVG, no external asset) */
-    --cursor-fingerprint: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cg fill='none' stroke-linecap='round'%3E%3Cg stroke='%230B0D12' stroke-width='3.4'%3E%3Cpath d='M8.5 7.5c4.5-3 10.5-3 15 0'/%3E%3Cpath d='M5.5 20c-1-5 1-10 5-12.5s10-2.5 13.5 1 4.5 7.5 3.5 12'/%3E%3Cpath d='M8.5 24.5c-2-4-2-9 1.5-12s9-3 11.5.5S24 20 23 24'/%3E%3Cpath d='M12 27c-2-3.5-2.5-8 0-10.5s6-1.5 7 1.5.5 6-.5 9'/%3E%3Cpath d='M15.5 19c-.5 3 .5 6 2 8.5'/%3E%3C/g%3E%3Cg stroke='%2343edcd' stroke-width='1.6'%3E%3Cpath d='M8.5 7.5c4.5-3 10.5-3 15 0'/%3E%3Cpath d='M5.5 20c-1-5 1-10 5-12.5s10-2.5 13.5 1 4.5 7.5 3.5 12'/%3E%3Cpath d='M8.5 24.5c-2-4-2-9 1.5-12s9-3 11.5.5S24 20 23 24'/%3E%3Cpath d='M12 27c-2-3.5-2.5-8 0-10.5s6-1.5 7 1.5.5 6-.5 9'/%3E%3Cpath d='M15.5 19c-.5 3 .5 6 2 8.5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") 16 16, pointer;
-    --err: #F87171;
+    --cursor-fingerprint: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cg fill='none' stroke-linecap='round'%3E%3Cg stroke='%23111110' stroke-width='3.4'%3E%3Cpath d='M8.5 7.5c4.5-3 10.5-3 15 0'/%3E%3Cpath d='M5.5 20c-1-5 1-10 5-12.5s10-2.5 13.5 1 4.5 7.5 3.5 12'/%3E%3Cpath d='M8.5 24.5c-2-4-2-9 1.5-12s9-3 11.5.5S24 20 23 24'/%3E%3Cpath d='M12 27c-2-3.5-2.5-8 0-10.5s6-1.5 7 1.5.5 6-.5 9'/%3E%3Cpath d='M15.5 19c-.5 3 .5 6 2 8.5'/%3E%3C/g%3E%3Cg stroke='%23ff803f' stroke-width='1.6'%3E%3Cpath d='M8.5 7.5c4.5-3 10.5-3 15 0'/%3E%3Cpath d='M5.5 20c-1-5 1-10 5-12.5s10-2.5 13.5 1 4.5 7.5 3.5 12'/%3E%3Cpath d='M8.5 24.5c-2-4-2-9 1.5-12s9-3 11.5.5S24 20 23 24'/%3E%3Cpath d='M12 27c-2-3.5-2.5-8 0-10.5s6-1.5 7 1.5.5 6-.5 9'/%3E%3Cpath d='M15.5 19c-.5 3 .5 6 2 8.5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") 16 16, pointer;
+    --err: #ff5470;
 }
 
 html {
@@ -72,8 +74,8 @@ body {
     justify-content: center;
     padding: 20px;
     background:
-        radial-gradient(900px 520px at 70% -5%, rgba(13, 148, 136, 0.22), transparent 65%),
-        radial-gradient(700px 420px at 5% 105%, rgba(13, 148, 136, 0.12), transparent 65%),
+        radial-gradient(900px 520px at 70% -5%, rgba(196, 72, 14, 0.22), transparent 65%),
+        radial-gradient(700px 420px at 5% 105%, rgba(196, 72, 14, 0.12), transparent 65%),
         var(--ink-0);
     background-attachment: fixed;
     overflow-x: hidden;
@@ -86,8 +88,8 @@ body::before {
     inset: 0;
     pointer-events: none;
     background-image:
-        linear-gradient(rgba(77, 208, 200, 0.045) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(77, 208, 200, 0.045) 1px, transparent 1px);
+        linear-gradient(rgba(255, 100, 41, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 100, 41, 0.045) 1px, transparent 1px);
     background-size: 44px 44px;
     -webkit-mask-image: radial-gradient(800px 520px at 60% 15%, #000, transparent 75%);
     mask-image: radial-gradient(800px 520px at 60% 15%, #000, transparent 75%);
@@ -114,12 +116,12 @@ body::before {
     height: 38px;
     border-radius: 22px 22px 0 0;
     background:
-        linear-gradient(to bottom, #f1f5f8 0%, #aab3bc 28%, #5a636e 62%, #2a3039 100%);
-    border: 2px solid #1b2028;
+        linear-gradient(to bottom, #f1f5f8 0%, #aab3bc 28%, #5a636e 62%, #33312c 100%);
+    border: 2px solid #23211e;
     border-bottom: none;
     box-shadow:
         inset 0 2px 3px rgba(255, 255, 255, 0.55),
-        0 -4px 16px rgba(77, 208, 200, 0.12);
+        0 -4px 16px rgba(255, 100, 41, 0.12);
     position: relative;
 }
 
@@ -132,7 +134,7 @@ body::before {
     top: 9px;
     bottom: 0;
     border-radius: 14px 14px 0 0;
-    background: linear-gradient(to bottom, #05070a, #0d1016);
+    background: linear-gradient(to bottom, #080706, #11100e);
     box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.8);
 }
 
@@ -143,10 +145,10 @@ body::before {
     right: 14%;
     top: 12px;
     height: 1px;
-    background: rgba(77, 208, 200, 0.35);
+    background: rgba(255, 100, 41, 0.35);
 }
 
-/* Cabinet: carbon-weave gunmetal with a teal pinstripe.
+/* Cabinet: carbon-weave gunmetal with an orange pinstripe.
    Mobile first: control panel on top, speaker pairs along the bottom. */
 .boombox-body {
     position: relative;
@@ -158,25 +160,25 @@ body::before {
     gap: 10px;
     padding: 12px;
     border-radius: 16px;
-    border: 2px solid #232933;
+    border: 2px solid #302e2a;
     background:
         linear-gradient(45deg, rgba(255, 255, 255, 0.028) 25%, transparent 25% 75%, rgba(255, 255, 255, 0.028) 75%) 0 0 / 6px 6px,
-        linear-gradient(135deg, #1d222c 0%, #12151c 55%, #0b0d12 100%);
+        linear-gradient(135deg, #282724 0%, #1b1b19 55%, #111110 100%);
     box-shadow:
         0 24px 60px rgba(0, 0, 0, 0.65),
-        0 0 0 1px rgba(77, 208, 200, 0.10),
-        0 0 80px rgba(13, 148, 136, 0.10),
+        0 0 0 1px rgba(255, 100, 41, 0.10),
+        0 0 80px rgba(196, 72, 14, 0.10),
         inset 0 1px 0 rgba(255, 255, 255, 0.10),
         inset 0 -2px 6px rgba(0, 0, 0, 0.5);
 }
 
-/* teal pinstripe running around the cabinet */
+/* orange pinstripe running around the cabinet */
 .boombox-body::before {
     content: '';
     position: absolute;
     inset: 5px;
     border-radius: 12px;
-    border: 1px solid rgba(77, 208, 200, 0.32);
+    border: 1px solid rgba(255, 100, 41, 0.32);
     pointer-events: none;
 }
 
@@ -200,7 +202,7 @@ body::before {
     gap: 10px;
     background:
         radial-gradient(circle at center, rgba(0, 0, 0, 0.55) 0.8px, transparent 1.2px) 0 0 / 4px 4px,
-        linear-gradient(160deg, #10141b, #090b10);
+        linear-gradient(160deg, #161513, #0d0c0b);
     border: 1px solid var(--border);
     box-shadow:
         inset 0 2px 10px rgba(0, 0, 0, 0.8),
@@ -209,11 +211,11 @@ body::before {
 }
 
 .speaker.active {
-    border-color: var(--teal-dim);
+    border-color: var(--orange-dim);
     box-shadow:
         inset 0 2px 10px rgba(0, 0, 0, 0.8),
-        inset 0 0 22px rgba(13, 148, 136, 0.18),
-        0 0 14px rgba(77, 208, 200, 0.12);
+        inset 0 0 22px rgba(196, 72, 14, 0.18),
+        0 0 14px rgba(255, 100, 41, 0.12);
 }
 
 .tweeter-grille {
@@ -221,10 +223,10 @@ body::before {
     aspect-ratio: 1;
     flex: none;
     border-radius: 50%;
-    border: 2px solid #2b323d;
+    border: 2px solid #383530;
     background:
-        radial-gradient(circle at center, transparent 0.9px, #0b0d12 1px) 0 0 / 3px 3px,
-        #0b0d12;
+        radial-gradient(circle at center, transparent 0.9px, #111110 1px) 0 0 / 3px 3px,
+        #111110;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -235,7 +237,7 @@ body::before {
     width: 50%;
     aspect-ratio: 1;
     border-radius: 50%;
-    background: radial-gradient(circle at 35% 30%, #e8eef2, #7d8793 45%, #1c2128);
+    background: radial-gradient(circle at 35% 30%, #e8eef2, #7d8793 45%, #23211e);
     box-shadow: 0 0 3px rgba(0, 0, 0, 0.9);
     will-change: transform;
 }
@@ -246,10 +248,10 @@ body::before {
     max-width: 120px;
     aspect-ratio: 1;
     border-radius: 50%;
-    border: 3px solid #2b323d;
+    border: 3px solid #383530;
     background:
-        radial-gradient(circle at center, transparent 1.2px, #0b0d12 1.5px) 0 0 / 6px 6px,
-        radial-gradient(circle at 35% 30%, #2a313b, #0b0d12 70%);
+        radial-gradient(circle at center, transparent 1.2px, #111110 1.5px) 0 0 / 6px 6px,
+        radial-gradient(circle at 35% 30%, #34322d, #111110 70%);
     box-shadow:
         inset 0 0 24px rgba(0, 0, 0, 0.85),
         0 1px 0 rgba(255, 255, 255, 0.07);
@@ -260,10 +262,10 @@ body::before {
 }
 
 .speaker.active .speaker-grille {
-    border-color: #1c5f5c;
+    border-color: #8f3b16;
     box-shadow:
         inset 0 0 24px rgba(0, 0, 0, 0.85),
-        0 0 calc(8px + var(--amp) * 14px) rgba(77, 208, 200, calc(0.16 + var(--amp) * 0.3));
+        0 0 calc(8px + var(--amp) * 14px) rgba(255, 100, 41, calc(0.16 + var(--amp) * 0.3));
 }
 
 .woofer {
@@ -271,10 +273,10 @@ body::before {
     aspect-ratio: 1;
     border-radius: 50%;
     position: relative;
-    border: 4px solid #05070a;
+    border: 4px solid #080706;
     background:
-        radial-gradient(circle at center, #4b535e 0 12%, #22272f 13% 15%, transparent 16%),
-        repeating-radial-gradient(circle at center, #14181e 0 4px, #232932 4px 6px);
+        radial-gradient(circle at center, #56534b 0 12%, #2a2825 13% 15%, transparent 16%),
+        repeating-radial-gradient(circle at center, #1a1916 0 4px, #2c2a26 4px 6px);
     box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.9), 0 2px 6px rgba(0, 0, 0, 0.7);
     transform-origin: center;
     will-change: transform;
@@ -286,17 +288,17 @@ body::before {
     position: absolute;
     inset: 35%;
     border-radius: 50%;
-    background: radial-gradient(circle at 35% 30%, #aab4be, #46505c 60%, #14181e);
+    background: radial-gradient(circle at 35% 30%, #aab4be, #55514a 60%, #1a1916);
     box-shadow: inset 0 1px 3px rgba(255, 255, 255, 0.3), 0 1px 3px rgba(0, 0, 0, 0.8);
 }
 
-/* teal accent ring on the cone surround */
+/* orange accent ring on the cone surround */
 .woofer::after {
     content: '';
     position: absolute;
     inset: 12%;
     border-radius: 50%;
-    border: 1px solid rgba(77, 208, 200, 0.22);
+    border: 1px solid rgba(255, 100, 41, 0.22);
 }
 
 /* Cone pulse: driven by the live bass bands (--amp 0..1 set from JS) */
@@ -329,7 +331,7 @@ body::before {
     .speaker.active .speaker-grille {
         box-shadow:
             inset 0 0 24px rgba(0, 0, 0, 0.85),
-            0 0 12px rgba(77, 208, 200, 0.3);
+            0 0 12px rgba(255, 100, 41, 0.3);
     }
 }
 
@@ -346,7 +348,7 @@ body::before {
     border: 1px solid var(--border);
     background:
         repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.018) 0 1px, transparent 1px 3px),
-        linear-gradient(to bottom, #1a1e27, #12151c);
+        linear-gradient(to bottom, #22211e, #1b1b19);
     box-shadow:
         inset 0 1px 0 rgba(255, 255, 255, 0.08),
         inset 0 -2px 8px rgba(0, 0, 0, 0.45);
@@ -376,7 +378,7 @@ body::before {
     min-width: 0;
 }
 
-/* Master power: dark plastic button, IEC power symbol, teal glow while on */
+/* Master power: dark plastic button, IEC power symbol, orange glow while on */
 .power-btn {
     width: 34px;
     height: 34px;
@@ -402,7 +404,7 @@ body::before {
 }
 
 .power-btn:hover:not(:disabled) {
-    border-color: var(--teal-dim);
+    border-color: var(--orange-dim);
 }
 
 .power-btn:active:not(:disabled) {
@@ -414,15 +416,15 @@ body::before {
 
 .power-btn.on {
     color: var(--led-on);
-    border-color: var(--teal-dim);
+    border-color: var(--orange-dim);
     box-shadow:
         0 2px 0 #000,
         inset 0 1px 2px rgba(0, 0, 0, 0.25),
-        0 0 10px rgba(77, 208, 200, 0.45);
+        0 0 10px rgba(255, 100, 41, 0.45);
 }
 
 .power-btn.on svg {
-    filter: drop-shadow(0 0 4px var(--teal));
+    filter: drop-shadow(0 0 4px var(--signal));
 }
 
 .power-btn:disabled {
@@ -439,7 +441,7 @@ body::before {
     width: 34px;
     height: 34px;
     flex: none;
-    filter: drop-shadow(0 0 8px rgba(77, 208, 200, 0.45));
+    filter: drop-shadow(0 0 8px rgba(255, 100, 41, 0.45));
 }
 
 .brand-word {
@@ -452,7 +454,7 @@ body::before {
 }
 
 .brand-home { color: var(--text-1); }
-.brand-radio { color: var(--teal); }
+.brand-radio { color: var(--orange); }
 
 .badges {
     display: flex;
@@ -468,14 +470,14 @@ body::before {
     letter-spacing: 0.08em;
     padding: 3px 9px;
     border-radius: 999px;
-    color: var(--teal);
+    color: var(--signal);
     background: var(--ink-0);
-    border: 1px solid var(--teal-dim);
-    box-shadow: inset 0 0 8px rgba(13, 148, 136, 0.18);
+    border: 1px solid var(--orange-dim);
+    box-shadow: inset 0 0 8px rgba(196, 72, 14, 0.18);
     white-space: nowrap;
 }
 
-/* LCD now-playing: teal-backlit segmented window */
+/* LCD now-playing: amber-backlit segmented window */
 .lcd-display {
     position: relative;
     overflow: hidden;
@@ -486,10 +488,10 @@ body::before {
     outline: 1px solid var(--border);
     background:
         repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.18) 0 1px, transparent 1px 3px),
-        linear-gradient(to bottom, #07302d, #04201e);
+        linear-gradient(to bottom, #3a1908, #261004);
     box-shadow:
         inset 0 0 14px rgba(0, 0, 0, 0.7),
-        0 0 14px rgba(77, 208, 200, 0.14);
+        0 0 14px rgba(255, 100, 41, 0.14);
 }
 
 .lcd-content {
@@ -514,8 +516,8 @@ body::before {
     padding: 0;
     border: 0;
     border-radius: 4px;
-    background: #052a28;
-    color: rgba(143, 245, 236, 0.55); /* >= 3:1 on the LCD green */
+    background: #2e1406;
+    color: rgba(255, 178, 122, 0.55); /* >= 3:1 on the LCD amber */
     font-size: 17px;
     line-height: 1;
     cursor: pointer;
@@ -523,8 +525,8 @@ body::before {
 }
 
 .lcd-star[aria-pressed="true"] {
-    color: #8ff5ec;
-    text-shadow: 0 0 6px rgba(77, 208, 200, 0.7);
+    color: var(--lcd);
+    text-shadow: 0 0 6px rgba(255, 100, 41, 0.7);
 }
 
 .lcd-star:disabled {
@@ -542,8 +544,8 @@ body::before {
     font-size: 14px;
     font-weight: 600;
     letter-spacing: 0.04em;
-    color: #8ff5ec;
-    text-shadow: 0 0 6px rgba(77, 208, 200, 0.55);
+    color: var(--lcd);
+    text-shadow: 0 0 6px rgba(255, 100, 41, 0.55);
     white-space: nowrap;
 }
 
@@ -567,7 +569,7 @@ body::before {
 
 .lcd-text.error {
     color: var(--err);
-    text-shadow: 0 0 6px rgba(248, 113, 113, 0.5);
+    text-shadow: 0 0 6px rgba(255, 84, 112, 0.5);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -632,7 +634,7 @@ body::before {
     font-family: var(--mono);
     font-size: 8.5px;
     letter-spacing: 0.04em;
-    color: #2f6b2a;
+    color: #4f9a47;
 }
 
 .signal-lamp-container {
@@ -656,8 +658,8 @@ body::before {
     background: var(--led-on);
     box-shadow:
         inset 0 1px 2px rgba(0, 0, 0, 0.25),
-        0 0 8px var(--teal),
-        0 0 16px rgba(77, 208, 200, 0.5);
+        0 0 8px var(--signal),
+        0 0 16px rgba(255, 100, 41, 0.5);
 }
 
 .signal-label {
@@ -668,14 +670,14 @@ body::before {
     color: var(--text-3);
 }
 
-/* Tuning dial: teal-backlit glass */
+/* Tuning dial: amber-backlit glass */
 .dial-window {
     position: relative;
     padding: 10px;
     border-radius: 8px;
     border: 3px solid var(--plastic);
     outline: 1px solid var(--border);
-    background: linear-gradient(to bottom, #07090d, #10141b);
+    background: linear-gradient(to bottom, #0b0a09, #161513);
     box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.85);
 }
 
@@ -687,10 +689,10 @@ body::before {
     border-radius: 4px;
     border: 1px solid rgba(0, 0, 0, 0.5);
     background:
-        radial-gradient(120% 140% at 50% 120%, rgba(77, 208, 200, 0.32), transparent 70%),
-        linear-gradient(to bottom, rgba(13, 148, 136, 0.30), rgba(0, 91, 90, 0.34));
+        radial-gradient(120% 140% at 50% 120%, rgba(255, 100, 41, 0.32), transparent 70%),
+        linear-gradient(to bottom, rgba(196, 72, 14, 0.30), rgba(130, 46, 10, 0.34));
     box-shadow:
-        inset 0 1px 3px rgba(183, 245, 240, 0.25),
+        inset 0 1px 3px rgba(255, 214, 184, 0.25),
         inset 0 0 22px rgba(0, 0, 0, 0.45);
 }
 
@@ -723,7 +725,7 @@ body::before {
     align-items: center;
     font-family: var(--mono);
     font-size: 9px;
-    color: rgba(214, 252, 248, 0.85);
+    color: rgba(255, 232, 214, 0.85);
     white-space: nowrap;
     pointer-events: none;
 }
@@ -733,7 +735,7 @@ body::before {
     width: 1px;
     height: 5px;
     margin-bottom: 2px;
-    background: rgba(214, 252, 248, 0.55);
+    background: rgba(255, 232, 214, 0.55);
 }
 
 .dial-marker span { display: none; }
@@ -752,7 +754,7 @@ body::before {
 
 .dial-marker.selected span {
     font-weight: 700;
-    text-shadow: 0 0 6px rgba(255, 255, 255, 0.9), 0 0 12px rgba(77, 208, 200, 0.9);
+    text-shadow: 0 0 6px rgba(255, 255, 255, 0.9), 0 0 12px rgba(255, 100, 41, 0.9);
 }
 
 .dial-needle {
@@ -762,9 +764,9 @@ body::before {
     top: 15px;
     left: 10px;
     margin-left: -1px;
-    background: #ff5a4d;
+    background: #ff2e45;
     transform-origin: bottom center;
-    box-shadow: 0 0 6px #ff5a4d;
+    box-shadow: 0 0 6px #ff2e45;
     transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     z-index: 10;
 }
@@ -778,7 +780,7 @@ body::before {
     height: 0;
     border-left: 4px solid transparent;
     border-right: 4px solid transparent;
-    border-bottom: 8px solid #ff5a4d;
+    border-bottom: 8px solid #ff2e45;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -794,7 +796,7 @@ body::before {
     justify-content: space-between;
     font-family: var(--mono);
     font-size: 10px;
-    color: rgba(214, 252, 248, 0.6);
+    color: rgba(255, 232, 214, 0.6);
 }
 
 .dial-control {
@@ -816,7 +818,7 @@ body::before {
     font-family: var(--mono);
     font-size: 12px;
     letter-spacing: 0.2em;
-    color: rgba(214, 252, 248, 0.7);
+    color: rgba(255, 232, 214, 0.7);
 }
 
 /* The empty MY band: a sentence, not a label */
@@ -863,8 +865,8 @@ body::before {
     width: calc((100% - 12px) / 3);
     height: calc(100% - 10px);
     border-radius: 999px;
-    background: linear-gradient(to bottom, var(--teal), var(--teal-deep));
-    box-shadow: 0 0 10px rgba(77, 208, 200, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+    background: linear-gradient(to bottom, var(--signal), var(--orange));
+    box-shadow: 0 0 10px rgba(255, 100, 41, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.4);
     transition: transform 0.3s;
 }
 
@@ -911,22 +913,22 @@ body::before {
     height: 34px;
     padding: 0;
     border-radius: 50%;
-    border: 1px solid #323a47;
-    background: linear-gradient(to bottom, #2b313c, #1a1e27);
-    box-shadow: 0 2px 0 #07090d, inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    border: 1px solid #45423b;
+    background: linear-gradient(to bottom, #36342f, #22211e);
+    box-shadow: 0 2px 0 #0b0a09, inset 0 1px 0 rgba(255, 255, 255, 0.14);
     font-size: 15px;
     line-height: 1;
     cursor: pointer;
 }
 
-.search-btn:hover { border-color: var(--teal-dim); }
+.search-btn:hover { border-color: var(--orange-dim); }
 .search-btn:active { transform: translateY(1px); }
 .search-btn:focus-visible {
     outline: 3px solid var(--focus);
     outline-offset: 3px;
 }
 
-/* Preset buttons: dark metal keys, teal-lit when selected */
+/* Preset buttons: dark metal keys, orange-lit when selected */
 .preset-buttons {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -938,10 +940,10 @@ body::before {
     font-family: var(--sans);
     color: var(--text-1);
     cursor: pointer;
-    border: 1px solid #323a47;
-    background: var(--sheen), linear-gradient(to bottom, #2b313c, #1a1e27);
+    border: 1px solid #45423b;
+    background: var(--sheen), linear-gradient(to bottom, #36342f, #22211e);
     box-shadow:
-        0 3px 0 #07090d,
+        0 3px 0 #0b0a09,
         0 4px 8px rgba(0, 0, 0, 0.5),
         inset 0 1px 0 rgba(255, 255, 255, 0.14);
     transition: transform 0.08s, box-shadow 0.08s, background 0.15s, border-color 0.15s;
@@ -979,35 +981,35 @@ body::before {
     height: 2px;
     margin-left: -7px;
     border-radius: 1px;
-    background: #0a1514;
+    background: #150d09;
     box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.8);
 }
 
 .preset-btn:hover,
 .transport-btn:hover {
-    background: var(--sheen), linear-gradient(to bottom, #353c49, #202530);
-    border-color: var(--teal-dim);
+    background: var(--sheen), linear-gradient(to bottom, #413e38, #2b2925);
+    border-color: var(--orange-dim);
 }
 
 .preset-btn:active,
 .transport-btn:active {
     transform: translateY(2px);
-    box-shadow: 0 1px 0 #07090d, 0 2px 4px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 1px 0 #0b0a09, 0 2px 4px rgba(0, 0, 0, 0.5);
 }
 
 .preset-btn.selected {
-    color: #04201e;
-    border-color: var(--teal);
-    background: var(--sheen), linear-gradient(to bottom, #6fe6df, var(--teal-deep));
+    color: var(--ink-0);
+    border-color: var(--signal);
+    background: var(--sheen), linear-gradient(to bottom, var(--signal), var(--orange));
     box-shadow:
-        0 3px 0 #04403f,
-        0 0 14px rgba(77, 208, 200, 0.4),
+        0 3px 0 #7a2c0c,
+        0 0 14px rgba(255, 100, 41, 0.4),
         inset 0 1px 0 rgba(255, 255, 255, 0.5);
 }
 
 .preset-btn.selected::before {
-    background: var(--teal-ice);
-    box-shadow: 0 0 6px var(--teal-ice);
+    background: var(--orange-ice);
+    box-shadow: 0 0 6px var(--orange-ice);
 }
 
 /* Transport */
@@ -1026,13 +1028,13 @@ body::before {
     font-weight: 700;
     letter-spacing: 0.08em;
     box-shadow:
-        0 4px 0 #07090d,
+        0 4px 0 #0b0a09,
         0 6px 10px rgba(0, 0, 0, 0.5),
         inset 0 1px 0 rgba(255, 255, 255, 0.14);
 }
 
-.play-btn { border-color: var(--teal-dim); }
-.play-btn .btn-label { color: var(--teal); }
+.play-btn { border-color: var(--orange-dim); }
+.play-btn .btn-label { color: var(--signal); }
 .play-btn .btn-label::before { content: '\25B6\00a0'; }
 .stop-btn .btn-label::before { content: '\25A0\00a0'; }
 
@@ -1072,7 +1074,7 @@ body::before {
 
 .pilot-led.on {
     background: var(--led-on);
-    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.25), 0 0 8px var(--teal);
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.25), 0 0 8px var(--signal);
 }
 
 .zone-label {
@@ -1119,17 +1121,17 @@ body::before {
     width: calc(50% - 3px);
     height: calc(100% - 6px);
     border-radius: 999px;
-    background: linear-gradient(to bottom, #3d4552, #232831);
-    border: 1px solid #4a5361;
+    background: linear-gradient(to bottom, #4a4740, #2c2a26);
+    border: 1px solid #575349;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.15);
     transition: transform 0.3s, background 0.3s, border-color 0.3s;
 }
 
 .zone-toggle input:checked ~ .toggle-slider::before {
     transform: translateX(100%);
-    background: linear-gradient(to bottom, var(--teal), var(--teal-deep));
-    border-color: var(--teal);
-    box-shadow: 0 0 10px rgba(77, 208, 200, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+    background: linear-gradient(to bottom, var(--signal), var(--orange));
+    border-color: var(--signal);
+    box-shadow: 0 0 10px rgba(255, 100, 41, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.4);
 }
 
 .toggle-label-off,
@@ -1149,7 +1151,7 @@ body::before {
 .zone-toggle input:not(:checked) ~ .toggle-slider .toggle-label-off { color: var(--text-1); }
 .zone-toggle input:checked ~ .toggle-slider .toggle-label-on { color: var(--ink-0); }
 
-/* Volume knob: knurled aluminium with a teal pointer */
+/* Volume knob: knurled aluminium with a orange pointer */
 .volume-knob-container {
     display: flex;
     flex-direction: column;
@@ -1164,13 +1166,13 @@ body::before {
     border-radius: 50%;
     cursor: grab;
     touch-action: none;
-    border: 3px solid #0a0c10;
+    border: 3px solid #0e0d0b;
     background:
-        radial-gradient(circle at center, #1a1e27 0 22%, transparent 23%),
+        radial-gradient(circle at center, #22211e 0 22%, transparent 23%),
         repeating-conic-gradient(from 0deg, #cfd6dc 0 4deg, #7d8793 4deg 8deg);
     box-shadow:
         0 5px 10px rgba(0, 0, 0, 0.6),
-        0 0 0 2px #232831,
+        0 0 0 2px #2c2a26,
         inset 0 2px 3px rgba(255, 255, 255, 0.35),
         inset 0 -3px 5px rgba(0, 0, 0, 0.45);
 }
@@ -1184,8 +1186,8 @@ body::before {
     width: 4px;
     height: 24px;
     border-radius: 2px;
-    background: linear-gradient(to bottom, #8ff5ec, var(--teal-deep));
-    box-shadow: 0 0 6px rgba(77, 208, 200, 0.8);
+    background: linear-gradient(to bottom, var(--lcd), var(--orange-deep));
+    box-shadow: 0 0 6px rgba(255, 100, 41, 0.8);
     transform: translateX(-50%) rotate(90deg);
     transform-origin: 50% 27px;
 }
@@ -1194,7 +1196,7 @@ body::before {
     font-family: var(--mono);
     font-size: 12px;
     font-weight: 500;
-    color: var(--teal);
+    color: var(--signal);
     transition: opacity 0.2s;
 }
 
@@ -1209,7 +1211,7 @@ body::before {
 .volume-knob[aria-disabled="true"] ~ .volume-label,
 .volume-label.standby { color: var(--text-3); }
 
-/* mechub.org card edge, ported: a 1px teal-cyan-violet conic border whose
+/* mechub.org card edge, ported: a 1px orange conic border whose
    start angle follows the pointer (app.js sets --edge-angle/--mx/--my), faint
    at rest, fully lit on hover, press and keyboard focus. Keys, PLAY/STOP and
    the band switch also get the pointer spotlight and the fingerprint cursor;
@@ -1225,7 +1227,7 @@ body::before {
     padding: 1.5px;
     border-radius: inherit;
     background: conic-gradient(from var(--edge-angle, 0deg),
-        var(--edge-teal), var(--edge-cyan), var(--edge-violet), var(--edge-teal));
+        var(--edge-orange), var(--edge-light), var(--edge-deep), var(--edge-orange));
     -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
     -webkit-mask-composite: xor;
     mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
@@ -1394,7 +1396,7 @@ body::before {
     padding: 14px 16px 16px;
     color: var(--text-1);
     border: 1px solid var(--border);
-    background: linear-gradient(to bottom, #1a1e27, #12151c);
+    background: linear-gradient(to bottom, #22211e, #1b1b19);
     box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.6);
     /* phones: a bottom sheet */
     left: 0;
@@ -1423,7 +1425,7 @@ body::before {
     font-weight: 600;
     letter-spacing: 0.14em;
     text-transform: uppercase;
-    color: var(--teal);
+    color: var(--signal);
 }
 
 .search-close {
@@ -1492,8 +1494,8 @@ body::before {
 }
 
 .search-chip[aria-pressed="true"] {
-    border-color: var(--teal);
-    background: linear-gradient(to bottom, #6fe6df, var(--teal-deep));
+    border-color: var(--signal);
+    background: linear-gradient(to bottom, var(--signal), var(--orange));
     color: var(--ink-0);
 }
 
@@ -1563,9 +1565,9 @@ body::before {
     flex: none;
     width: 40px;
     height: 40px;
-    border: 1px solid #323a47;
+    border: 1px solid #45423b;
     border-radius: 50%;
-    background: linear-gradient(to bottom, #2b313c, #1a1e27);
+    background: linear-gradient(to bottom, #36342f, #22211e);
     color: var(--text-2);
     font-size: 16px;
     line-height: 1;
@@ -1573,9 +1575,9 @@ body::before {
 }
 
 .search-star[aria-pressed="true"] {
-    border-color: var(--teal);
-    color: var(--teal);
-    text-shadow: 0 0 6px rgba(77, 208, 200, 0.6);
+    border-color: var(--signal);
+    color: var(--signal);
+    text-shadow: 0 0 6px rgba(255, 100, 41, 0.6);
 }
 
 /* Desktop: a side panel */
